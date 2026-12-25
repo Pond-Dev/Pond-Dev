@@ -1,4 +1,1 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/pond-dark.svg">
-  <img src="art/pond-light.svg" width="100%" alt="A pond with ripples and two koi">
-</picture>
+<img src="art/dawn.svg" width="100%" alt="Sunhapas Arunruviwat. I build websites for small businesses, and the systems that run behind them.">
